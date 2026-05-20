@@ -1,0 +1,842 @@
+/* * {
+    border: 1px solid white;
+} */
+
+
+body {
+    background-color: #FDFBD4;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+    background-image: url("images/bodybackground.png");
+    background-attachment: fixed;
+    font-family: "Michroma";
+    src: url(fonts/Michroma/Michroma-Regular.ttf);
+    font-style: normal;
+    font-display: swap;
+
+}
+
+header {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    overflow: hidden;
+    padding: 16px;
+    margin-bottom: 0;
+    margin: 0px 16px 0px 16px;
+    color: white;
+
+}
+
+/* HAMBURGER BUTTON */
+
+.hamburger {
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: white;
+    font-size: 2rem;
+
+    cursor: pointer;
+
+    z-index: 1000;
+    position: absolute;
+    right: 16px;
+    top: 10px;
+}
+
+
+
+.leftHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.albumName {
+    font-size: 0.7rem;
+    font-weight: 100;
+}
+
+.rightHeader {
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.rightHeader a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.75rem
+}
+
+.albumTitle {
+    font-weight: bold;
+    color:#FF5F15;
+    
+}
+
+.smalltext {
+    font-size: 0.8rem;
+}
+
+/* ORANGE BAR */
+
+.orangeBar {
+    background-color: #FF5F15;
+    width: 100vw;
+    height: 75px;
+    position: absolute;
+    bottom: 550px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.orangeBar img {
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: -22px;
+}
+
+/* TEXT SCROLLER */
+
+/* SCROLLING TICKER */
+
+.tickerWrap {
+    width: 100vw;
+    overflow: hidden;
+
+    background:black;
+
+    border-top: 1px solid #FF5F15;
+    border-bottom: 1px solid #FF5F15;
+
+    position: absolute;
+    
+    bottom: 511px;
+
+    z-index: 5;
+}
+
+.ticker {
+    display: flex;
+    width: fit-content;
+
+    animation: scrollText 18s linear infinite;
+}
+
+.ticker span {
+    white-space: nowrap;
+
+    color: #FF5F15;
+
+    font-size: 0.75rem;
+
+    padding-right: 48px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+@keyframes scrollText {
+    from {
+        transform: translateX(0%);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* NEW ALBUM */
+
+.newAlbum {
+    color: white;
+    padding: 16px;
+    margin: 0px 16px 0px 16px;
+    position: absolute;
+    bottom: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+
+.newAlbum a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.listenNow {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 0;
+
+
+}
+
+.listenNow img {
+    height: 20px;
+
+    filter: invert();
+
+}
+
+/* FOOTER */
+
+.footer {
+    position: absolute;
+    height: 100px;
+    width: 100%;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 0;
+
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: .75rem;
+}
+
+
+
+
+
+
+
+/* ABOUT PAGE */
+
+.aboutPage {
+    background-image: none;
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    display: flex;
+
+}
+
+.aboutBody {
+
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    text-wrap: balance;
+    gap: 24px;
+    margin-right: 400px;
+    padding: 24px;
+
+
+
+
+
+
+}
+
+.aboutBody p {
+    color: white;
+    margin-left: 16px;
+}
+
+/* .bioContainer {
+    width: 50vw;
+    height: 50vh;
+} */
+
+.bioTextContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.locationText {
+    font-size: 0.5rem;
+}
+
+.bioContainer img {
+    height: 600px;
+
+}
+
+.rightBio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.rightBio img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: -55px;
+    margin-left: -16px;
+}
+
+/* MERCH BODY */
+
+.merchBody {
+    /* background-image: url("images/bodybackground.png");
+    background-attachment: fixed; */
+    background-image: none;
+    background-color: #EEE5B8;
+
+
+}
+
+.tshirtcontainer {
+    display: grid;
+
+    /* Responsive grid */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 220px));
+
+    /* Centers cards when there are only a few */
+    justify-content: center;
+
+    gap: 20px;
+
+    padding: 32px;
+
+
+}
+
+.card {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    cursor: pointer;
+
+}
+
+.card:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    max-height: 320px;
+    object-fit: contain;
+}
+
+.card p {
+    font-size: .7rem;
+}
+
+.cardLink {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* VIDEO SECTION */
+
+.videoSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 64px;
+    gap: 16px;
+}
+
+.videoSection iframe {
+    border: 3px solid white;
+    border-radius: 16px;
+}
+
+
+
+/* MUSIC SECTION */
+
+.songNumber {
+    font-size: 2.5rem;
+    color: #FF5F15;
+}
+
+.songContainer {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.song {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+   
+}
+
+.songNameDuration {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    gap: 64px;
+}
+
+.musicPageHeader h1 {
+    color: white;
+   
+}
+
+.musicPageHeader img {
+    height: 100px;
+    width: 100px;
+
+    /* filter: invert(48%) sepia(93%) saturate(2570%) hue-rotate(355deg); */
+
+}
+
+.musicPageHeader {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 24px 0px 24px;
+}
+
+.songContainer a {
+    color: white;
+    text-decoration: none;
+   
+    cursor: pointer;
+}
+
+.song:hover {
+
+
+    transform: scale(1.03);
+    opacity: 0.9;
+
+}
+
+.song {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+
+
+
+
+
+
+/* EDITS */
+
+/* =========================
+   MOBILE FIXES
+========================= */
+
+@media (max-width: 768px) {
+
+    /* GENERAL */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* HAMBURGER */
+
+    .hamburger {
+        display: block;
+
+        position: absolute;
+        right: 16px;
+        top: 28px;
+
+        background: none;
+        border: none;
+
+        color: white;
+
+        font-size: 1.5rem;
+
+        cursor: pointer;
+
+        z-index: 1000;
+
+        transition: transform 0.2s ease;
+    }
+
+    .hamburger:hover {
+        transform: scale(1.1);
+    }
+
+    /* HEADER */
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+        gap: 16px;
+        height: auto;
+
+        position: relative;
+    }
+
+    /* SLIDE OUT NAV */
+
+    .rightHeader {
+        position: fixed;
+
+        top: 0;
+        right: -100%;
+
+        width: 60px;
+        height: 100vh;
+
+        background: rgba(0, 0, 0, 0.96);
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 24px;
+
+        padding: 120px 32px;
+
+        transition: right 0.35s ease;
+
+        z-index: 999;
+
+        border-left: 1px solid rgba(255,255,255,0.2);
+
+        backdrop-filter: blur(12px);
+    }
+
+    .rightHeader.active {
+        right: 0;
+    }
+
+    .rightHeader a {
+        color: white;
+        text-decoration: none;
+
+        font-size: 0.9rem;
+
+        transition: transform 0.2s ease,
+                    opacity 0.2s ease;
+    }
+
+    .rightHeader a:hover {
+        transform: translateX(8px);
+        opacity: 0.7;
+    }
+
+    /* ORANGE BAR */
+
+    .orangeBar {
+        bottom: 520px;
+        height: 60px;
+    }
+
+    .orangeBar img {
+        height: 100px;
+        width: 100px;
+        top: -10px;
+    }
+
+    /* NEW ALBUM */
+
+    .newAlbum {
+        bottom: 200px;
+        gap: 12px;
+        padding: 24px;
+    }
+
+    .albumTitle {
+        font-size: 1rem;
+        line-height: 1;
+    }
+
+   .listenNow {
+    font-size: .7rem;
+   }
+
+   
+
+    /* FOOTER */
+
+    .footer {
+        gap: 16px;
+        /* flex-wrap: wrap; */
+        justify-content: center;
+        padding-left: 24px;
+        height: auto;
+        bottom: 20px;
+    }
+
+    .footer a {
+        font-size: 0.65rem;
+    }
+
+    /* ABOUT PAGE */
+
+    .aboutBody {
+        position: relative;
+        flex-direction: column;
+        margin-right: 0;
+        padding-top: 48px;
+        padding-bottom: 48px;
+        width: 100%;
+        z-index: 2;
+        
+    }
+
+    .bioContainer img {
+        max-height: 400px;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .bioTextContainer {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .rightBio {
+        width: 100%;
+        max-width: 500px;
+        font-size: .6rem;
+        text-align: center;
+    }
+
+    .rightBio img {
+        width: 140px;
+        height: auto;
+        margin-bottom: -20px;
+        margin-left: 0;
+    }
+
+    /* MUSIC PAGE */
+
+    .musicPageHeader {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .songContainer {
+        padding: 16px;
+    }
+
+    .song {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .songNameDuration {
+        width: 100%;
+        gap: 16px;
+    }
+
+    .songNumber {
+        font-size: 2rem;
+    }
+
+    /* VIDEOS */
+
+    .videoSection {
+        padding: 16px;
+    }
+
+   
+
+    .videoSection iframe {
+        filter:
+            contrast(1.05)
+            saturate(0.9)
+            brightness(0.95);
+    
+        box-shadow:
+            0 0 20px rgba(255,255,255,0.08);
+
+            width: 100%;
+            height: auto;
+           aspect-ratio: 16/9;
+    }
+
+    /* MERCH */
+
+    .tshirtcontainer {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 160px));
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .card p {
+        text-align: center;
+    }
+
+    /* SCROLLER */
+
+.tickerWrap {
+    bottom: 490px;
+}
+
+.ticker span {
+    font-size: 0.6rem;
+}
+}
+
+
+/* PAGE TRANSITIONS */
+
+body.fade-out {
+    opacity: 0;
+    filter: blur(16px);
+
+    transform: scale(1.01);
+
+    transition:
+        opacity 0.4s ease,
+        filter 0.4s ease,
+        transform 0.4s ease;
+}
+
+/* CAMCORDER */
+
+/* =========================
+   CAMCORDER EFFECT
+========================= */
+
+.camcorderOverlay {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    min-height: 100vh;
+}
+
+/* SCANLINES */
+
+.camcorderOverlay::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            rgba(255,255,255,0.03),
+            rgba(255,255,255,0.03) 1px,
+            transparent 1px,
+            transparent 3px
+        );
+
+    pointer-events: none;
+
+    z-index: 9999;
+}
+
+/* GRAIN */
+
+.camcorderOverlay::after {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+
+    opacity: 0.08;
+
+    pointer-events: none;
+
+    z-index: 9998;
+
+    animation: grainFlicker 0.2s infinite;
+}
+
+/* REC TEXT */
+
+.camcorderOverlay .recIndicator {
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    color: red;
+
+    font-size: 0.8rem;
+
+    z-index: 10000;
+
+    animation: blink 1s infinite;
+}
+
+/* TIMESTAMP */
+
+.camcorderOverlay .timestamp {
+    position: fixed;
+
+    bottom: 20px;
+    right: 20px;
+
+    color: white;
+
+    font-size: 0.7rem;
+
+    opacity: 0.8;
+
+    z-index: 10000;
+}
+
+/* ANIMATIONS */
+
+@keyframes blink {
+    50% {
+        opacity: 0.2;
+    }
+}
+
+@keyframes grainFlicker {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    25% {
+        transform: translate(1px, -1px);
+    }
+
+    50% {
+        transform: translate(-1px, 1px);
+    }
+
+    75% {
+        transform: translate(1px, 1px);
+    }
+
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
